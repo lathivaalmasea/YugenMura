@@ -1,0 +1,6 @@
+package: name='com.yugenmura.vrexploration' versionCode='1' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'26'
+targetSdkVersion:'36'
+native-code: 'arm64-v8a'
+      A: android:glEsVersion(0x01010281)=(type 0x11)0x30000
+        A: android:screenOrientation(0x0101001e)=(type 0x10)0x0

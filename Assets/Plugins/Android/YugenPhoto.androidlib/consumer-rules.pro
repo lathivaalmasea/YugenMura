@@ -1,0 +1,2 @@
+-keep class com.yugenmura.photo.GalleryWriter { public *; }
+-keep class com.yugenmura.photo.GalleryWriter$SaveResult { public *; }

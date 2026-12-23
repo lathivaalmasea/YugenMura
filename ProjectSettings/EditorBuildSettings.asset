@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/YugenMura/Scenes/MainMenu.unity
+    guid: 37019f6e1a96f5240ad9b3b9b2af4e3f
+  - enabled: 1
+    path: Assets/YugenMura/Scenes/YugenMura.unity
+    guid: e9818548d75fe1243befe36ce2e6aade
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 163e18296063fee4980ee7524e80f3ac, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 960312308863e18458df9b7cde3521ac, type: 2}

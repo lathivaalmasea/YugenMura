@@ -1,0 +1,10 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.yugenmura.photo'
+    compileSdk getProperty('unity.compileSdkVersion') as int
+    defaultConfig {
+        minSdk getProperty('unity.minSdkVersion') as int
+        consumerProguardFiles 'consumer-rules.pro'
+    }
+}

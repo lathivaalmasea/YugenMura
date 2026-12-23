@@ -1,0 +1,56 @@
+# Folder otomatis & cache Unity (jangan di-upload)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Output build, backup & arsip lokal
+/[Bb]uild/
+/[Bb]uilds/
+/[Bb]ackups/
+/Submission/
+
+# Dokumen preview, duplikat dev & sisa pengumpulan tugas
+/Documentation/Preview/
+/Documentation/Implementation_Preview/
+/Documentation/PackageSubmission.py
+/Documentation/GeneratePreview.py
+/Documentation/Screenshots.zip
+/Documentation/Screenshots/28_About.png
+
+# File hasil generate Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+.gradle/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# File build & paket besar
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.stackdump
+
+# File sistem
+.DS_Store
+Thumbs.db
